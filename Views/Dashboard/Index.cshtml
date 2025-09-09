@@ -1,0 +1,68 @@
+﻿@{
+    Layout = "_Layout";
+}
+
+<div class="dashboard-container">
+    <h2 class="dashboard-title">Dashboard Overview</h2>
+
+    <!-- Summary Cards -->
+    <div class="dashboard-cards">
+        <div class="card card-total">
+            <h3>Total Claims</h3>
+            <p>125</p>
+        </div>
+        <div class="card card-pending">
+            <h3>Pending</h3>
+            <p>15</p>
+        </div>
+        <div class="card card-approved">
+            <h3>Approved</h3>
+            <p>95</p>
+        </div>
+        <div class="card card-rejected">
+            <h3>Rejected</h3>
+            <p>15</p>
+        </div>
+    </div>
+
+    <!-- Recent Activity Table -->
+    <h3 style="margin-top: 20px; color:#1e3a8a;">Recent Claims</h3>
+    <table class="dashboard-table">
+        <thead>
+            <tr>
+                <th>Claim ID</th>
+                <th>Lecturer</th>
+                <th>Month</th>
+                <th>Hours</th>
+                <th>Status</th>
+                <th>Submitted On</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1004</td>
+                <td>John Smith</td>
+                <td>August 2025</td>
+                <td>22</td>
+                <td>Pending</td>
+                <td>2025-09-06</td>
+            </tr>
+            <tr>
+                <td>1005</td>
+                <td>Sarah Jones</td>
+                <td>July 2025</td>
+                <td>18</td>
+                <td>Approved</td>
+                <td>2025-08-08</td>
+            </tr>
+            <tr>
+                <td>1006</td>
+                <td>David Brown</td>
+                <td>June 2025</td>
+                <td>15</td>
+                <td>Rejected</td>
+                <td>2025-07-02</td>
+            </tr>
+        </tbody>
+    </table>
+</div>

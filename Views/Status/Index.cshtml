@@ -1,0 +1,46 @@
+﻿@{
+    Layout = "_Layout";
+}
+
+<div class="status-container">
+    <h2>Track Your Claims</h2>
+
+    <table class="status-table">
+        <thead>
+            <tr>
+                <th>Claim ID</th>
+                <th>Month</th>
+                <th>Hours Worked</th>
+                <th>Submitted On</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1001</td>
+                <td>August 2025</td>
+                <td>20</td>
+                <td>2025-09-01</td>
+                <td><span class="status-badge status-pending">Pending</span></td>
+                <td><button class="btn btn-primary">View</button></td>
+            </tr>
+            <tr>
+                <td>1002</td>
+                <td>July 2025</td>
+                <td>18</td>
+                <td>2025-08-05</td>
+                <td><span class="status-badge status-approved">Approved</span></td>
+                <td><button class="btn btn-primary">Download</button></td>
+            </tr>
+            <tr>
+                <td>1003</td>
+                <td>June 2025</td>
+                <td>15</td>
+                <td>2025-07-02</td>
+                <td><span class="status-badge status-rejected">Rejected</span></td>
+                <td><button class="btn btn-secondary">Resubmit</button></td>
+            </tr>
+        </tbody>
+    </table>
+</div>

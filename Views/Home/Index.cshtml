@@ -1,0 +1,20 @@
+﻿@{
+    Layout = "_Layout";
+}
+
+<div class="home-hero">
+    <div class="home-card">
+        <h2>Welcome to the Contract Monthly Claim System</h2>
+        <p>
+            This system allows lecturers to submit claims, upload supporting documents,
+            and track the progress of approvals. Programme Coordinators and Academic Managers
+            can easily verify and approve the claims.
+        </p>
+
+        <div style="display:flex; justify-content:center; gap:20px; flex-wrap:wrap; margin-top:20px;">
+            <a asp-controller="Claims" asp-action="Index" class="btn btn-primary">Submit a Claim</a>
+            <a asp-controller="Status" asp-action="Index" class="btn btn-primary">Track Your Claim</a>
+            <a asp-controller="Dashboard" asp-action="Index" class="btn btn-primary">Dashboard</a>
+        </div>
+    </div>
+</div>

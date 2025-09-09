@@ -1,0 +1,40 @@
+﻿@{
+    Layout = "_Layout";
+}
+
+<h2>Register</h2>
+
+<form>
+    <label>Full Name:</label>
+    <input type="text" placeholder="Enter full name" />
+
+    <label>Email Address:</label>
+    <input type="email" placeholder="Enter email" />
+
+    <label>Password:</label>
+    <input type="password" placeholder="Enter password" />
+
+    <label>Role:</label>
+    <select>
+        <option>Lecturer</option>
+        <option>Coordinator</option>
+        <option>Manager</option>
+    </select>
+
+    <button type="submit">Register</button>
+</form>
+
+<p>
+    Already have an account?
+    <a asp-controller="Account" asp-action="Login">Login here</a>
+</p>
+
+<hr />
+<p style="text-align:center;">
+    <a asp-controller="Home" asp-action="Index">Home</a> |
+    <a asp-controller="Claims" asp-action="Index">Submit Claim</a> |
+    <a asp-controller="Dashboard" asp-action="Index">Dashboard</a> |
+    <a asp-controller="Status" asp-action="Index">Track Status</a> |
+    <a asp-controller="Account" asp-action="Register">Register</a> |
+    <a asp-controller="Account" asp-action="Login">Login</a>
+</p>
