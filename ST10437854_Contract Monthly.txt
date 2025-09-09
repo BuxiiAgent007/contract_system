@@ -1,0 +1,29 @@
+Design Choices:
+
+The system was built using the ASP.NET Core MVC framework, which breaks the application into Models, Views, and Controllers. This setup helps keep the code organized, easy to maintain, and scalable. Controllers manage the business logic and handle user requests, while Views are responsible for displaying the interface. Models represent key data like Users, Contracts, and Claims, making it easier to manage data. Razor Pages were used for the front-end because they work well with C# and reduce the need for extra JavaScript code. Security was a top priority, with the AccountController handling user login and role-based permissions, ensuring only authorized users can access sensitive contract information.
+Database Structure
+The backend uses a relational database with several main tables:
+•	Users, which stores login info and user profiles and controls access based on roles.
+•	Contracts, which contains details about agreements including IDs, descriptions, the parties involved, and validity periods.
+•	Claims, which are linked to Contracts and store issues or requests, including their status and timestamps.
+•	Status, which keeps track of the progress of contracts and claims (like Active, Pending, or Closed).
+Entity Framework Core is used as the ORM to automate database management tasks such as creating tables, running migrations, and managing relationships. Foreign keys help maintain data links between tables, like linking Claims to Contracts and Contracts to Users.
+
+GUI Layout:
+
+The user interface was created with Razor Views and Bootstrap for easy responsiveness. The main structure is defined in _Layout.cshtml, which has a consistent navigation bar throughout the site. Important pages include:
+•	Login/Register pages for user authentication.
+•	Dashboard that gives an overview of contracts, claims, and their statuses.
+•	Contracts Page to view, edit, or submit claims related to contracts.
+•	Claims Page to add new claims or check existing ones.
+•	Status Page to see live updates about contracts and claims.
+The interface focuses on clarity by grouping related actions, and it uses built-in validation in forms to avoid incorrect data entry. Errors are handled with the Error.cshtml page to show user-friendly messages.
+
+Assumptions and Constraints:
+
+•	Users have different roles (such as admin or client) with different access rights.
+•	Contracts and claims are tied only to registered users for accountability.
+•	The system runs in a secure environment with HTTPS enabled.
+•	The MVC design with EF Core allows the system to scale without needing major redesigns.
+Constraints include the system’s dependence on SQL Server or similar databases, which limits portability without changes. Also, though basic security and validation are included, advanced features like contract encryption might need to be added later.
+
